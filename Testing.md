@@ -1,0 +1,1 @@
+Projektas buvo testuojamas remiantis toliau pateiktais atvejais.
