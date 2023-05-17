@@ -1,5 +1,5 @@
 ## Pagrindinis langas
-## Menu
+### Menu
 ## Today langas
 ## Upcoming langas
 ## Kalendoriaus langas
