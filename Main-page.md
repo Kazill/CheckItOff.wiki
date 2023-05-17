@@ -4,7 +4,7 @@ Prisijungus prie paskyros atsiveria pagrindinis programos langas.
 **PRIDĖTI FOTO MAIN PAGE**
 
 ### Menu
-Kairėje pagrindinio puslapio pusėje yra Menu skiltis su "Task" skirtingais užduočių langais: šiandienos užduotys "Today", artėjančios užduotys "Upcoming" ir užduotys kalendoriuje "Calendar". Kita skiltis yra "Categories" šioje skiltyje rodomos sukurtos kategorijos, kurias sukurti galima paspaudus "+Add New Category" mygtuką.
+Kairėje pagrindinio puslapio pusėje yra Menu skiltis su "Task" skirtingais užduočių langais: šiandienos užduotys "Today", artėjančios užduotys "Upcoming" ir užduotys kalendoriuje "Calendar". Kita skiltis yra "Categories" šioje skiltyje rodomos sukurtos kategorijos, kurias sukurti galima paspaudus "+Add New Category" mygtuką. Paspaudus ant kategorijos pavadinimo rodomas sąrašas su tai kategorijai priklausančiomis užduotimis. **PATIKSLINTI PASKUTINĮ SAKINĮ, AR TAIP VEIKIA**
 
 **PRIDĖTI MENU FOTO**
 
