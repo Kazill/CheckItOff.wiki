@@ -31,7 +31,6 @@ Menu skiltyje pasirinkus "Calendar" atsiveria kalendoriaus langas. Rodomas mėne
 
 **PAPILDYTI/PATAISYTI KAIP VEIKIA KALENDORIUS**
 
-**PRIDĖTI KALENDORIAUS LANGO FOTO**
 ![image](https://github.com/Kazill/CheckItOff/assets/124060943/c40caf58-b358-43fe-a9f6-2baceef58757)
 
 
