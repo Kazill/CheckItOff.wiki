@@ -2,6 +2,8 @@
 Prisijungus prie paskyros atsiveria pagrindinis programos langas.
 
 **PRIDĖTI FOTO MAIN PAGE**
+![image](https://github.com/Kazill/CheckItOff/assets/124060943/1e32add4-63d9-490a-a68c-7ed7c54ddc1c)
+
 
 ### Menu
 Kairėje pagrindinio puslapio pusėje yra Menu skiltis su "Task" skirtingais užduočių langais: šiandienos užduotys "Today", artėjančios užduotys "Upcoming" ir užduotys kalendoriuje "Calendar". Kita skiltis yra "Categories" šioje skiltyje rodomos sukurtos kategorijos, kurias sukurti galima paspaudus "+Add New Category" mygtuką. Paspaudus ant kategorijos pavadinimo rodomas sąrašas su tai kategorijai priklausančiomis užduotimis. **PATIKSLINTI PASKUTINĮ SAKINĮ, AR TAIP VEIKIA**
