@@ -25,9 +25,7 @@ Menu skiltyje pasirinkus "Upcoming" atsiveria artėjančių užduočių langas. 
 
 
 ### Kalendoriaus langas
-Menu skiltyje pasirinkus "Calendar" atsiveria kalendoriaus langas. Rodomas mėnesio kalendorius su jame pažymėtomis užduotimis pagal užbaigimo datą "End Date". Paspaudus ant dienos su užduotimi pereinama atitinkamai į "Today" arba "Upcoming" langą, kuriame yra įrašyta užduotis. Galima peržiūrėti skirtingų mėnesių užduotis. 
-
-**PAPILDYTI/PATAISYTI KAIP VEIKIA KALENDORIUS**
+Menu skiltyje pasirinkus "Calendar" atsiveria kalendoriaus langas. Rodomas mėnesio kalendorius su jame pažymėtomis užduotimis pagal užbaigimo datą "End Date". Galima peržiūrėti skirtingų mėnesių užduotis. 
 
 ![image](https://github.com/Kazill/CheckItOff/assets/124060943/c40caf58-b358-43fe-a9f6-2baceef58757)
 
