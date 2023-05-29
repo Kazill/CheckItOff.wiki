@@ -22,6 +22,8 @@ Numatytasis programos langas yra "Today", tai šiandienos užduočių sąrašas.
 Menu skiltyje pasirinkus "Upcoming" atsiveria artėjančių užduočių langas. Į kurį užduotys pridedamos paspaudus "+Add New Task" mygtuką. Pridėta užduotis rodoma "Upcoming" lange nurodant jos pavadinimą "Tittle", aprašymą "Description" bei užbaigimo datą "End Date". Taip pat yra langelis, kuriame varnele galima pažymėti atliktą užduotį. Yra užduoties paieškos langas, kuriame paspaudus "Search" mygtuką surandama užduotis pagal pavadinimą.
 
 **PRIDĖTI UPCOMING LANGO FOTO, KUR YRA IR SU VARNELE IR BE TASKS**
+![image](https://github.com/Kazill/CheckItOff/assets/124060943/15af14fe-7037-4336-a602-b8253b904339)
+
 
 ### Kalendoriaus langas
 Menu skiltyje pasirinkus "Calendar" atsiveria kalendoriaus langas. Rodomas mėnesio kalendorius su jame pažymėtomis užduotimis pagal užbaigimo datą "End Date". Paspaudus ant dienos su užduotimi pereinama atitinkamai į "Today" arba "Upcoming" langą, kuriame yra įrašyta užduotis. Galima peržiūrėti skirtingų mėnesių užduotis. 
