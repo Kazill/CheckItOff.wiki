@@ -6,8 +6,8 @@ Prisijungus prie paskyros atsiveria pagrindinis programos langas.
 
 
 ### Menu
-Kairėje pagrindinio puslapio pusėje yra Menu skiltis su "Task" skirtingais užduočių langais: šiandienos užduotys "Today", artėjančios užduotys "Upcoming" ir užduotys kalendoriuje "Calendar". Kita skiltis yra "Categories" šioje skiltyje rodomos sukurtos kategorijos, kurias sukurti galima paspaudus "+Add New Category" mygtuką.
-![image](https://github.com/Kazill/CheckItOff/assets/124060943/119f3fa0-fe99-4876-958b-f199f15605a7)
+Kairėje pagrindinio puslapio pusėje yra Menu skiltis su "Task" skirtingais užduočių langais: šiandienos užduotys "Today", artėjančios užduotys "Upcoming" ir užduotys kalendoriuje "Calendar". Kita skiltis yra "Categories", kurias sukurti galima paspaudus "+Add New Category" mygtuką.
+![image](https://github.com/Kazill/CheckItOff/assets/124060943/119f3fa0-fe99-4876-958b-f199f15605a7)![image](https://github.com/Kazill/CheckItOff/assets/105065547/2aa3aa10-041f-43cd-998b-4c173b4e857a)
 ![image](https://github.com/Kazill/CheckItOff/assets/105065547/2aa3aa10-041f-43cd-998b-4c173b4e857a)
 
 
