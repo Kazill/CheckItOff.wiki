@@ -31,6 +31,8 @@ Menu skiltyje pasirinkus "Calendar" atsiveria kalendoriaus langas. Rodomas mėne
 **PAPILDYTI/PATAISYTI KAIP VEIKIA KALENDORIUS**
 
 **PRIDĖTI KALENDORIAUS LANGO FOTO**
+![image](https://github.com/Kazill/CheckItOff/assets/124060943/c40caf58-b358-43fe-a9f6-2baceef58757)
+
 
 ### Užduoties pridėjimo forma
 Paspaudus "+Add New Task" mygtuką "Today" arba "Upcoming" lange atsiveria užduoties pridėjimo forma. Užpildžius pavadinimo (Tittle), aprašymo (Description) laukus, pasirinkus kategoriją iš sąrašo bei nustačius užbaigimo datą "End Date" paspaudus mygtuką "Save" užduotis išsaugoma užduočių sąraše. Jį galima matyti atitinkamai "Today" arba "Upcoming" lange. Nusprendus nepridėti užduoties formą galima uždaryti paspaudus "X" mygtuką.
