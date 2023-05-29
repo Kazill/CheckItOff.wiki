@@ -39,5 +39,5 @@ Paspaudus "+Add New Task" mygtuką "Today" arba "Upcoming" lange atsiveria uždu
 
 **ATNAUJINTI FOTO IR APRAŠĄ, JEI YRA DAR FUNKCIJŲ**
 
-![image](https://github.com/Kazill/CheckItOff/assets/105065547/06550343-7e3a-46e0-8b86-f5f63268c3e0)
+![image](https://github.com/Kazill/CheckItOff/assets/124060943/136ecf98-b164-4c70-9757-6cc1e98ff15c)
 
